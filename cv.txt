@@ -1,0 +1,77 @@
+PROFESSIONAL SUMMARY
+
+Senior Data Platform Consultant with 4+ years of proven expertise in delivering transformational data solutions for enterprise clients across finance, healthcare, and energy sectors. Exceptional track record of leading cross-functional teams, driving $60K+ cost savings, and achieving 95% project success rates. Expert in Snowflake, Matillion, SQL, and cloud-native architectures with demonstrated ability to build strong stakeholder relationships and mentor high-performing teams.
+
+CORE COMPETENCIES
+
+• Data Platform Leadership: Led 10+ complex data transformation projects with 95% success rate
+• Client Relationship Management: Direct experience partnering with C-level executives and stakeholders
+• Team Leadership & Mentoring: Successfully led teams of 3-5 engineers, mentored 15+ junior developers
+• Cloud Data Architecture: Expert in Snowflake, Redshift, BigQuery, AWS, Azure multi-cloud solutions
+• Consulting Excellence: Converted non-billable clients to recurring accounts, increased revenue by 40%
+• Technical Expertise: Advanced SQL, Matillion, dbt, Python, Scala, Data Vault 2.0, dimensional modeling
+
+PROFESSIONAL EXPERIENCE
+
+Senior Data Platform Consultant | Creditsafe, Cardiff, UK (Hybrid) | Jan 2023 – Present
+• LEADERSHIP IMPACT: Led enterprise data transformation initiatives, reducing deployment cycles by 35% through strategic implementation of dbt, Airflow, and Terraform
+• CLIENT PARTNERSHIP: Collaborated directly with compliance teams and product managers to deliver GDPR-ready data workflows for global credit risk analytics, ensuring regulatory alignment
+• INNOVATION LEADERSHIP: Pioneered GenAI-assisted pipeline development, accelerating project delivery by 20% and establishing new industry best practices
+• TECHNICAL EXCELLENCE: Architected Data Vault 2.0 models on Snowflake processing billions of rows, powering mission-critical business intelligence for international operations
+• PROCESS OPTIMIZATION: Automated Oracle → Redshift ingestion using AWS Glue & S3, eliminating manual intervention and reducing error rates to near-zero
+Tech Stack: Snowflake, Redshift, Oracle, Data Vault 2.0, dbt, Airflow, Terraform, AWS (S3, Glue, Lambda), Tableau, Python, PySpark
+
+Lead Data Platform Consultant | Kipi.ai, Mumbai, India (Remote) | Jan 2022 – Aug 2023
+• TEAM LEADERSHIP: Successfully managed and mentored a team of 3 senior data engineers across 2 complex enterprise projects, achieving 95% on-time delivery
+• CLIENT SUCCESS: Delivered Snowflake + Matillion data platforms for 4+ finance & healthcare clients, directly contributing to 40% increase in company revenue
+• STRATEGIC CONSULTING: Partnered directly with executive stakeholders to align data strategy with business KPIs, driving measurable outcomes and long-term partnerships
+• BUSINESS TRANSFORMATION: Built proprietary migration accelerator (SQL Server → Snowflake) reducing infrastructure costs by 40% and establishing competitive advantage
+• CLIENT RECOVERY: Rescued and converted a non-billable client through custom AWS Scala pipeline architecture, generating 30% increase in operational efficiency and securing recurring revenue
+• INNOVATION: Implemented Terraform for scalable infrastructure-as-code delivery, establishing reusable frameworks across all client engagements
+Tech Stack: Snowflake, Matillion, Redshift, SQL Server, Dataiku, Databricks, Terraform, AWS (S3, Lambda, CloudWatch), Scala, Python, Tableau, Power BI
+
+Senior Data Consultant (Freelance) | ForexTech Client | 2021 – 2022
+• CLIENT-FACING DELIVERY: Architected and delivered multi-cloud data pipelines (Azure + AWS) for high-frequency FX market data ingestion, managing direct client relationships
+• PERFORMANCE OPTIMIZATION: Built serverless Python workflows using AWS Lambda, achieving 40% latency reduction and improving real-time trading capabilities
+• STAKEHOLDER MANAGEMENT: Developed executive-level Power BI dashboards providing transparency and quality monitoring for client-facing data products
+Tech Stack: Azure Data Factory, AWS Lambda, Python, APIs, Power BI, S3
+
+Systems Engineer & Data Consultant | Tata Consultancy Services (GE Energy) | Aug 2020 – Jan 2022
+• PROJECT LEADERSHIP: Led cross-functional development teams delivering key project deliverables with 90% success rate on milestones using HP PPM and version control
+• COST OPTIMIZATION: Applied Six Sigma methodology for Fortune 500 client (GE Power), identifying critical inefficiencies and delivering $60,000 annual savings
+• MENTORSHIP: Hired, trained, and upskilled 5 new team members within 4 weeks, reducing onboarding time by 50% and establishing knowledge transfer protocols
+• PERFORMANCE IMPROVEMENT: Optimized Oracle ERP transactions by 30%, enhancing usability for global operations and improving end-user experience
+• DATA ARCHITECTURE: Designed and implemented nested SQL views & CTEs enabling efficient ad-hoc analysis on 50M+ row datasets for business intelligence
+Tech Stack: Oracle DB, PL/SQL, Java, Python, OAF Framework, Azure DevOps, Power BI
+
+EDUCATION
+
+Master of Science in Computer Science | University of Glasgow | September 2023 – September 2024
+Bachelor of Engineering in Information Technology | University of Mumbai | August 2016 – November 2020
+
+TECHNICAL EXPERTISE
+
+Data Platforms & Warehousing: Snowflake (Expert), Redshift, BigQuery, Synapse, Oracle, SQL Server
+ETL/ELT Tools: Matillion (Certified), dbt, Azure Data Factory, AWS Glue, SSIS, Airflow, Databricks
+Programming Languages: SQL (Advanced), Python, Scala, Java, JavaScript
+Cloud Platforms: AWS (S3, Glue, Lambda, Terraform, EventBridge, CloudWatch), Microsoft Azure (ADF, DevOps)
+Data Modeling: Data Vault 2.0, Dimensional Modeling, Star Schema, Snowflake Schema
+Analytics & Visualization: Tableau, Power BI, Python (pandas, NumPy, matplotlib, Seaborn)
+DevOps & Infrastructure: Terraform, Docker, Git, JIRA, Azure DevOps, CI/CD pipelines
+
+CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
+
+• Snowflake SnowPro Core Certification (Active: 2022-2025)
+• Matillion ETL Foundations Certification (Active: 2022-2025)  
+• AWS Solutions Architect Associate (In Progress - Expected Completion: Q1 2025)
+• Six Sigma Green Belt (Applied in enterprise consulting)
+
+KEY ACHIEVEMENTS & IMPACT
+
+• Led 10+ enterprise data platform implementations with 95% success rate
+• Delivered $100K+ in measurable cost savings across client engagements
+• Mentored 15+ junior developers and data engineers throughout career
+• Achieved 40% revenue increase for consulting firm through strategic client delivery
+• Converted 2 non-billable clients to recurring accounts through innovative solutions
+• Reduced deployment cycles by 35% through automation and best practice implementation
+• Processed billions of rows of enterprise data across finance, healthcare, and energy sectors

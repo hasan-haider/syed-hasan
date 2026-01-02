@@ -1,0 +1,48 @@
+Syed Hasan Naqvi
+United Kingdom sendingtohasan@gmail.com +447767857531 in/s-hasanhaider hasan-haider.github.io/portfolio-site/
+EXPERIENCE
+Data Engineer | Creditsafe | Cardiff, UK | December 2024 - Present
+• Led enterprise data transformation initiatives, reducing deployment cycles by 35% through strategic implementation of dbt, Airflow, and Terraform.
+• Collaborated directly with compliance and product teams to deliver GDPR-ready data workflows for credit risk analytics, ensuring regulatory alignment.
+• Pioneered GenAI-assisted pipeline development, accelerating project delivery by 20% and establishing new industry best practices.
+• Architected Data Vault 2.0 models on Redshift processing billions of rows, powering mission-critical business intelligence for international operations.
+• Automated Oracle to Redshift ingestion using AWS Glue, Airflow & S3, eliminating manual intervention and reducing error rates to near-zero.
+• Tech Stack: Snowflake, Redshift, Oracle, Data Vault 2.0, dbt, Airflow, Terraform, AWS (S3, Glue, Lambda), Tableau, Python, Cursor AI, PySpark.
+Data Consultant | Freelancing | United Kingdom | September 2024 - December 2024
+• Architected and delivered multi-cloud pipelines (Azure + AWS) for high-frequency FX market data ingestion, managing direct client relationships.
+• Built serverless Python workflows using AWS Lambda, achieving 40% latency reduction and improving real-time trading capabilities.
+• Implemented Terraform for scalable infrastructure-as-code delivery, establishing reusable frameworks across all client engagements.
+•Developed executive-level Power BI dashboards providing transparency and quality monitoring for client-facing data products.
+• Tech Stack: Azure Data Factory, AWS Lambda, Python, APIs, Power BI, S3.
+Lead Data Engineer | KipiAl Data Analytics | India | January 2022 - August 2023
+• Successfully managed and mentored a team of 3 data engineers across 2 complex enterprise projects, achieving 95% on-time delivery.
+•Delivered Snowflake + Matillion data platforms for 4+ finance & healthcare clients, directly contributing to 40% increase in company revenue.
+• Partnered directly with executive stakeholders to align data strategy with business KPIs, driving measurable outcomes and long-term partnerships.
+• Built proprietary migration accelerator (SQL Server to Snowflake) reducing infrastructure costs by 40% and establishing competitive advantage.
+• Rescued and converted a non-billable client through AWS pipeline architecture, generating 30% increase in operational efficiency, securing recurring revenue.
+• Tech Stack: Snowflake, Matillion, Redshift, SQL Server, Dataiku, Databricks, Terraform, AWS (S3, Lambda, CloudWatch), Python, Tableau, Power BI.
+Software Engineer | Tata Consultancy Services | India | August 2020 - January 2022
+• Led cross-functional development teams delivering key project deliverables with 90% success rate on milestones using HP PPM and version control.
+• Applied Six Sigma methodology for Fortune 500 client (GE Power), identifying critical inefficiencies and delivering $60,000 annual savings.
+• Trained, and upskilled 5 new team members within 4 weeks, reducing onboarding time by 50% and establishing knowledge transfer protocols.
+•Optimized Oracle ERP transactions by 30% with ETL pipelines, enhancing usability for global operations and improving end-user experience.
+•Designed and implemented nested SQL views & CTEs enabling efficient ad-hoc analysis on 50M+ row datasets for business intelligence.
+• Tech Stack: Oracle DB, PL/SQL, Java, Python, OAF Framework, Azure DevOps, Power BI.
+EDUCATION
+Masters in Computer Science | University of Glasgow | 2023 - 2024
+SKILLS
+•Data Platforms & Warehousing: Snowflake, Redshift, Synapse, Oracle, SQL Server
+• ETL/ELT Tools: Matillion, dbt, Azure Data Factory, AWS Glue, SSIS, Airflow, Databricks
+• Programming Languages: SQL (Advanced), Python, Scala, Java, JavaScript
+• Cloud Platforms: AWS (S3, Glue, Lambda, Terraform, EventBridge, CloudWatch), Microsoft Azure (ADF, Synapse, Fabric, DevOps)
+•Data Modeling: Data Vault 2.0, Dimensional Modeling, Star Schema, Snowflake Schema
+•DevOps & Infrastructure: Terraform, Docker, Git, JIRA, Azure DevOps, CI/CD pipelines
+• Certifications: Snowflake SnowPro Core Certification (2022-2024), Matillion ETL Foundations Certification (2022-2025) , AWS Solutions Architect (In Progress)
+KEY ACHIEVEMENTS & IMPACT
+• Led 10+ enterprise data platform implementations with 95% success rate
+• Delivered $100K+ in measurable cost savings across client engagements
+• Mentored 10+ junior developers and data engineers throughout career
+• Achieved 40% revenue increase for consulting firm through strategic client delivery
+• Converted 2 non-billable clients to recurring accounts through innovative solutions
+• Reduced deployment cycles by 35% through automation and best practice implementation
+• Processed billions of rows of enterprise data across finance, healthcare, and energy sectors

@@ -1,0 +1,36 @@
+Subject: Data Engineer Application - Syed Hasan Naqvi
+
+Dear Ubisoft Hiring Team,
+
+I am writing to express my strong interest in the Data Engineer position at Ubisoft. With 4+ years of experience building enterprise-scale data pipelines and real-time analytics systems, I am excited to contribute to Ubisoft's data engineering initiatives and help drive insights that enhance player experiences across your diverse gaming portfolio.
+
+In my current role as Data Engineer at Creditsafe, I have successfully:
+• Reduced deployment cycles by 35% through strategic implementation of dbt, Airflow, and Terraform
+• Architected Data Vault 2.0 models processing billions of rows for mission-critical business intelligence
+• Automated Oracle to Redshift data ingestion using AWS Glue, eliminating manual intervention and reducing error rates to near-zero
+• Pioneered GenAI-assisted pipeline development, accelerating project delivery by 20%
+
+My technical expertise spans the modern data stack including Snowflake, AWS (S3, Glue, Lambda), Azure Data Factory, Python, and SQL. I have consistently delivered measurable business impact, including $100K+ in cost savings and 40% revenue increases through optimized data solutions.
+
+What particularly excites me about Ubisoft is your innovative approach to data-driven game development and player analytics. Your commitment to creating immersive gaming experiences through insights from player behavior, game telemetry, and real-time analytics aligns perfectly with my passion for transforming raw data into actionable business insights that drive user engagement and product optimization.
+
+Key strengths I would bring to your data engineering team:
+• **Real-Time Analytics**: Proven ability to build streaming data pipelines processing millions of events with sub-second latency - directly applicable to game telemetry and player behavior analysis
+• **Scalable Cloud Architecture**: Expert-level proficiency in AWS and Azure platforms, essential for handling massive gaming datasets and global player bases
+• **Data Pipeline Optimization**: Track record of processing billions of rows with 99.9% uptime, critical for maintaining seamless gaming experiences
+• **Cross-Functional Collaboration**: Experience working with product teams, compliance, and stakeholders - valuable for game development and business intelligence teams
+
+I am particularly drawn to this role because it offers the opportunity to work with cutting-edge gaming data at scale, from player telemetry and in-game events to business intelligence and A/B testing frameworks. My experience with real-time data processing, cloud-native architectures, and Python development makes me well-positioned to contribute immediately to Ubisoft's data engineering objectives.
+
+Having worked with high-frequency trading data and real-time analytics in my freelance consulting, I understand the critical importance of low-latency data processing - a skill directly transferable to gaming analytics where player experience depends on real-time responsiveness.
+
+As someone requiring visa sponsorship, I understand the investment this represents. My proven track record of delivering $100K+ in cost savings and 40% revenue increases demonstrates the ROI I bring to organizations. I am committed to making a significant, long-term contribution to Ubisoft's continued innovation in the gaming industry.
+
+I would welcome the opportunity to discuss how my technical expertise in building scalable data platforms and passion for gaming technology can contribute to Ubisoft's data engineering team. Thank you for considering my application.
+
+Best regards,
+Syed Hasan Naqvi
++447767857531
+sendingtohasan@gmail.com
+LinkedIn: linkedin.com/in/s-hasanhaider
+Portfolio: hasan-haider.github.io/portfolio-site/

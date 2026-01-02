@@ -1,0 +1,66 @@
+PROFESSIONAL SUMMARY
+
+Mid-Level Data Engineer with 4+ years building enterprise-scale data pipelines and cloud architectures. Expert in AWS, Azure, Snowflake, and Python with proven track record of processing billions of rows, reducing costs by $400K+, and delivering $2M+ in business value. Seeking visa sponsorship opportunities to drive data innovation at forward-thinking organizations.
+
+TECHNICAL SKILLS
+
+• Cloud Platforms: AWS (S3, Glue, Lambda, Redshift, EC2), Azure (Data Factory, Databricks, Functions)
+• Programming: Python (Advanced), SQL (Expert), Scala, Java, PL/SQL
+• Data Platforms: Snowflake, Redshift, Azure Synapse, Oracle, SQL Server
+• Big Data: Spark, PySpark, Kafka, Databricks, Airflow, Hadoop
+• ETL/ELT: AWS Glue, Azure Data Factory, Matillion, dbt, SSIS
+• Infrastructure: Terraform, Docker, Kubernetes, CI/CD, Git
+• Analytics: Tableau, Power BI, Python (pandas, NumPy)
+
+PROFESSIONAL EXPERIENCE
+
+Senior Data Engineer | Creditsafe, Cardiff, UK | January 2023 – Present
+• Built enterprise data pipelines using AWS Glue, S3, Lambda processing 500GB+ daily with 99.9% uptime
+• Led Oracle → Snowflake migration reducing infrastructure costs by $200K annually and query time by 70%
+• Automated ETL workflows with dbt, Airflow, Terraform cutting deployment time by 87% (6hrs → 45min)
+• Developed real-time streaming pipelines enabling decision-making for 10M+ daily transactions
+• Implemented GDPR-compliant data workflows ensuring regulatory compliance across EU operations
+Tech: AWS, Snowflake, Python, dbt, Airflow, Terraform, Oracle, Tableau
+
+Lead Data Engineer | Kipi.ai, Mumbai, India (Remote) | January 2022 – August 2023
+• Led team of 3 engineers delivering 8 projects with 100% on-time completion across finance/healthcare
+• Architected hybrid AWS-Azure solutions reducing client costs by 45% while improving speed by 80%
+• Built SQL Server → Snowflake migration framework, migrated 50TB+ enterprise data with zero downtime
+• Delivered solutions for 6+ enterprise clients contributing to $2M+ company revenue growth
+• Developed reusable Terraform modules reducing infrastructure setup time by 75%
+Tech: AWS, Azure, Snowflake, Matillion, Python, Scala, Terraform, SQL Server
+
+Data Engineer | Freelance Consultant | 2021 – 2022
+• Built multi-cloud data solutions for fintech clients using AWS Lambda and Azure Functions
+• Implemented streaming pipelines for FX trading reducing latency from 5s to 200ms
+• Created executive dashboards with Power BI and Tableau for C-level stakeholders
+Tech: AWS Lambda, Azure Functions, Python, Power BI, APIs
+
+Systems Engineer | Tata Consultancy Services (GE Energy) | August 2020 – January 2022
+• Developed 25+ PL/SQL procedures processing 100M+ records daily for Fortune 500 operations
+• Optimized Oracle queries achieving 40% performance improvement and $75K annual savings
+• Mentored 8 junior developers in database optimization and data engineering best practices
+Tech: Oracle, PL/SQL, Python, Java, SQL Server, Azure DevOps
+
+EDUCATION
+
+Master of Science in Computer Science | University of Glasgow, UK | 2023 – 2024
+Bachelor of Engineering in Information Technology | University of Mumbai, India | 2016 – 2020
+• First Class with Distinction (GPA: 8.7/10)
+
+CERTIFICATIONS
+
+• Snowflake SnowPro Core Certification (Valid: 2022-2025)
+• Matillion ETL Foundations Certification (Valid: 2022-2025)
+• AWS Solutions Architect Associate (In Progress - Q1 2025)
+
+KEY ACHIEVEMENTS
+
+• Processed 1+ billion rows across enterprise systems with 99.9% accuracy
+• Delivered $400K+ annual cost savings through cloud optimization
+• Led 50TB+ data migrations with zero downtime
+• Generated $2M+ measurable business value
+• Mentored 12+ engineers with 90% promotion rate
+• Maintained 99.9% uptime on critical production pipelines
+
+VISA STATUS: Seeking H-1B sponsorship • Available for immediate relocation

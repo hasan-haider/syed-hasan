@@ -1,0 +1,37 @@
+Subject: Senior Data Engineer Application - Syed Hasan Naqvi
+
+Dear Scalable Capital Hiring Team,
+
+I am writing to express my strong interest in the Senior Data Engineer position at Scalable Capital. With 4+ years of experience building enterprise-scale data platforms and analytics solutions, I am excited to contribute to Scalable Capital's mission of democratizing wealth management through innovative data-driven technologies.
+
+In my current role as Data Engineer at Creditsafe, I have successfully:
+• Reduced deployment cycles by 35% through strategic implementation of dbt, Airflow, and Terraform
+• Architected Data Vault 2.0 models processing billions of rows for mission-critical business intelligence
+• Automated Oracle to Redshift data ingestion using AWS Glue, eliminating manual intervention and reducing error rates to near-zero
+• Pioneered GenAI-assisted pipeline development, accelerating project delivery by 20%
+
+My technical expertise spans the modern data stack including Snowflake, AWS (S3, Glue, Lambda), Azure Data Factory, Python, and SQL. I have consistently delivered measurable business impact, including $100K+ in cost savings and 40% revenue increases through optimized data solutions.
+
+What particularly excites me about Scalable Capital is your innovative approach to fintech analytics and your commitment to building scalable, data-driven investment platforms. Your focus on providing transparent, algorithm-driven wealth management solutions aligns perfectly with my passion for transforming complex financial data into actionable insights that drive business growth and customer value.
+
+Key strengths I would bring to your analytics platform team:
+• Financial Data Expertise: Proven experience with credit risk analytics, compliance workflows, and GDPR-aligned data processing - directly applicable to wealth management and investment analytics
+• Real-Time Analytics Platform: Built streaming data pipelines processing millions of transactions daily, essential for real-time portfolio monitoring and risk assessment
+• Regulatory Compliance: Extensive experience with GDPR-compliant data workflows and financial data governance, critical for European fintech operations
+• Scalable Cloud Architecture: Expert-level proficiency in AWS and Azure platforms, essential for handling massive financial datasets and supporting rapid user growth
+• Team Leadership: Successfully led teams of 3+ engineers and mentored 10+ junior developers, valuable for senior-level contributions and knowledge transfer
+
+I am particularly drawn to this role because it offers the opportunity to work with cutting-edge fintech analytics at scale, from real-time portfolio optimization and risk modeling to customer behavior analysis and regulatory reporting. My experience with high-frequency financial data processing, cloud-native architectures, and Python development makes me well-positioned to contribute immediately to Scalable Capital's analytics platform objectives.
+
+Having worked extensively with financial data at Creditsafe and built FX trading analytics solutions, I understand the critical importance of data accuracy, low-latency processing, and regulatory compliance in financial services - skills directly transferable to wealth management and investment analytics.
+
+As someone requiring visa sponsorship, I understand the investment this represents. My proven track record of delivering $100K+ in cost savings and 40% revenue increases demonstrates the ROI I bring to organizations. I am committed to making a significant, long-term contribution to Scalable Capital's continued innovation in the European fintech landscape.
+
+I would welcome the opportunity to discuss how my technical expertise in building scalable financial data platforms and passion for fintech innovation can contribute to Scalable Capital's analytics platform team. Thank you for considering my application.
+
+Best regards,
+Syed Hasan Naqvi
++447767857531
+sendingtohasan@gmail.com
+LinkedIn: linkedin.com/in/s-hasanhaider
+Portfolio: hasan-haider.github.io/portfolio-site/
